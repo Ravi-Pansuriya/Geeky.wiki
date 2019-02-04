@@ -1,1 +1,1 @@
-Welcome to the Geeky-ESP32 wiki!
+Welcome to the Geeky wiki!
