@@ -3,7 +3,7 @@ Authentication is required to authenticate the MQTT client while connecting to t
 
 To authenticate you need your registered email as username and Auth key as password. (you can find auth key at dashboard of web panel)
 
-If you are using `GeekyMQTT` you just have to simply pass username and password while creating class object.
+If you are using `GeekyMQTT` you just have to simply pass username and password along with WiFiClient while creating class object.
 ```
 // Publisher
 MQTTPublisher publisher(client, Username, AuthKey);
