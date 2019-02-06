@@ -16,4 +16,8 @@ Or if you are using `PubSubClient`
 ```
 client.connect(clientId, Username, Password));
 ```
-Check [here](https://pubsubclient.knolleary.net/api.html#connect3) for more details about `connect` method.
+Check [here](https://pubsubclient.knolleary.net/api.html#connect3) for more detail about `connect` method.
+
+Same way you can authenticate your MQTT client if you are using any other client for your development board.
+
+# Topic
