@@ -30,4 +30,13 @@ GeekyMQTT has multilevel and very specific topic structure for different devices
 
 Don't understand? let's look at format below:
 
-###Examples:
+![Topic format 1](https://github.com/Ravi-Pansuriya/Geeky/blob/master/Docs/Images/topic_sample_1.png)
+
+### Examples:
+```
+String topic;
+topic = controllerId + "/devices/" + deviceId;
+topic = controllerId + "/devices/#";
+topic = controllerId + "/#";
+
+```
