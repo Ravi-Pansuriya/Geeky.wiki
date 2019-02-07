@@ -32,11 +32,18 @@ Don't understand? let's look at format below:
 
 ![Topic format 1](https://github.com/Ravi-Pansuriya/Geeky/blob/master/Docs/Images/topic_sample_1.png)
 
-### Examples:
+Example:
 ```
 String topic;
 topic = controllerId + "/devices/" + deviceId;
-topic = controllerId + "/devices/#";
-topic = controllerId + "/#";
+```
 
+and if you wish to subscribe for multiple devices you can use # (wildcard) at topic level 3. It will listen all the messages published for devices/sensors for specified controller.
+
+![Topic with wild card](https://github.com/Ravi-Pansuriya/Geeky/blob/master/Docs/Images/topic_sample_2.png)
+
+Example:
+```
+topic = controllerId + "/devices/#";  // for all devices
+topic = controllerId + "/sensors/#";  // for all sensors
 ```
