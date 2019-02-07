@@ -1,1 +1,0 @@
-[**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/How-to-use)
