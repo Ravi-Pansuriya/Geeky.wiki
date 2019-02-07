@@ -6,3 +6,6 @@ Welcome to the Geeky wiki!
 - [Supported devices and sensors](https://github.com/Ravi-Pansuriya/Geeky/wiki/Supported-devices-and-sensors)
 - [Linking with Amazon Alexa](https://github.com/Ravi-Pansuriya/Geeky/wiki/Linking-with-Amazon-Alexa)
 - [Linking with Google Home](https://github.com/Ravi-Pansuriya/Geeky/wiki/Linking-with-Google-Home)
+
+
+[**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/How-to-use)
