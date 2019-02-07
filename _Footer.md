@@ -1,1 +1,1 @@
-[Next page ->](https://github.com/Ravi-Pansuriya/Geeky/wiki/How-to-use)
+[**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/How-to-use)
