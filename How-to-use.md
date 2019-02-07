@@ -5,3 +5,5 @@
 5. Copy controller id which is useful to subscribe a topic and received messages only published by devices/sensors under that controller.
 6. Also copy device ids which are used to identify device/sensor while communicating with server and also used to subscribe and listen to specific device/sensor messages.
 7. Check examples for connections and basic communication using Esp32 [here](https://github.com/Ravi-Pansuriya/Geeky/tree/master/Esp32/Example-01).
+
+[**< Prev**](https://github.com/Ravi-Pansuriya/Geeky/wiki) | [**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Authentication-and-Topic-Generation-(MQTT))
