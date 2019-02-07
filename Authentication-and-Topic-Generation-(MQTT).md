@@ -3,7 +3,7 @@ Authentication is required to authenticate the MQTT client while connecting to t
 
 To authenticate you need your registered email as username and Auth key as password. (you can find auth key at dashboard of web panel)
 
-If you are using `GeekyMQTT` you just have to simply pass username and password along with WiFiClient while creating class object.
+If you are using `GeekyMQTT` you just have to simply pass username and password along with `WiFiClient` while creating class object.
 ```
 // Publisher
 MQTTPublisher publisher(client, Username, AuthKey);
@@ -21,3 +21,13 @@ Check [here](https://pubsubclient.knolleary.net/api.html#connect3) for more deta
 Same way you can authenticate your MQTT client if you are using any other client for your development board.
 
 # Topic
+
+In MQTT, the word topic refers to an UTF-8 string that the broker uses to filter messages for each connected client. The topic consists of one or more topic levels. Each topic level is separated by a forward slash (topic level separator).
+
+In comparison to a message queue, MQTT topics are very lightweight.
+
+GeekyMQTT has multilevel and very specific topic structure for different devices/sensors listed under same controller. You can choose to subscribe either specific device/sensor or all devices/sensor of specified controller. To publish message you have to specify topic till 3rd level. 
+
+Don't understand? let's look at format below:
+
+###Examples:
