@@ -47,3 +47,8 @@ Example:
 topic = controllerId + "/devices/#";  // for all devices
 topic = controllerId + "/sensors/#";  // for all sensors
 ```
+
+and of course you can use wild card (#) at topic level 2 to listen all the messages of devices and sensors all together.
+```
+topic = controllerId + "/#";  // for all devices and sensors
+```
