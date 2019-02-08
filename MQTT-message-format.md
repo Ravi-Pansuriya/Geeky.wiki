@@ -26,7 +26,7 @@ Example:
 - **type** - indicates the type of device and make easy to parse data according to specified type.
 - **data** - holds the actual values for controlling the device. i.e. power, temperature, modes etc..
 
-For more details about type and data check [here](https://github.com/Ravi-Pansuriya/Geeky/wiki/Supported-devices-and-sensors)
+For more details about **type** and **data** check [here](https://github.com/Ravi-Pansuriya/Geeky/wiki/Supported-devices-and-sensors)
 
 For parsing and generating JSON packet in Arduino we have used `ArduinoJson`. you can find more details about it [here](https://arduinojson.org).
 
