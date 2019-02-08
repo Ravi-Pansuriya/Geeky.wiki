@@ -17,6 +17,6 @@
 | **Humidity**          | 102  | Yes         | No           | No          |
 | **Ambient Light**     | 103  | Yes         | No           | No          |
 
-Sensors can only be written publishing via MQTT client. And only readable via Geeky web panel and mobile app as of now. (Feature to read sensor values for Alexa and Home will be added later)
+Sensors data can only be updated via publishing packet using MQTT client. And only readable via Geeky web panel and mobile app as of now. (Feature to read sensor values for Alexa and Home will be added later)
 
 [**< Prev**](https://github.com/Ravi-Pansuriya/Geeky/wiki/MQTT-message-format) | [**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Linking-with-Amazon-Alexa)
