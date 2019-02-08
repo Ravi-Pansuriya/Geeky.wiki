@@ -1,1 +1,1 @@
-Alexa
+[**< Prev**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Supported-devices-and-sensors) | [**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Linking-with-Google-Home)
