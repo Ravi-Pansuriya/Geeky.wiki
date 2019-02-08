@@ -54,4 +54,4 @@ topic = controllerId + "/#";  // for all devices and sensors
 ```
 
 
-[**< Prev**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Authentication-and-Topic-Generation-(MQTT)) | [**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/MQTT-message-format)
+[**< Prev**](https://github.com/Ravi-Pansuriya/Geeky/wiki/How-to-use) | [**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/MQTT-message-format)
