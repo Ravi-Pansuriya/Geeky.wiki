@@ -1,19 +1,19 @@
 ### Devices:
 | Devices                       | Geeky       | Amazon Alexa | Google Home |
 |-------------------------------|-------------|--------------|-------------|
-| Switch                        | **yes**     | **yes**      | **yes**     |
-| Outlet                        | **yes**     | **yes**      | **yes**     |
-| Light                         | **yes**     | **yes**      | **yes**     |
-| Color Light (RGB)             | **yes**     | **yes**      | **yes**     |
-| Air Conditioner               | **yes**     | **yes**      | **yes**     |
-| Fan                           | **yes**     | **yes**      | **yes**     |
-| Ceiling Fan                   | **yes**     | **yes**      | **yes**     |
+| Switch                        | **Yes**     | **Yes**      | **Yes**     |
+| Outlet                        | **Yes**     | **Yes**      | **Yes**     |
+| Light                         | **Yes**     | **Yes**      | **Yes**     |
+| Color Light (RGB)             | **Yes**     | **Yes**      | **Yes**     |
+| Air Conditioner               | **Yes**     | **Yes**      | **Yes**     |
+| Fan                           | **Yes**     | **Yes**      | **Yes**     |
+| Ceiling Fan                   | **Yes**     | **Yes**      | **Yes**     |
 
 ### Sensors:
 | Sensors                       | Geeky       | Amazon Alexa | Google Home |
 |-------------------------------|-------------|--------------|-------------|
-| Temperature                   | **yes**     | **no**       | **no**      |
-| Humidity                      | **yes**     | **no**       | **no**      |
-| Ambient Light                 | **yes**     | **no**       | **no**      |
+| Temperature                   | **Yes**     | **No**       | **No**      |
+| Humidity                      | **Yes**     | **No**       | **No**      |
+| Ambient Light                 | **Yes**     | **No**       | **No**      |
 
 
