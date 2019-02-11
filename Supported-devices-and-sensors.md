@@ -62,6 +62,8 @@ For parsing and generating JSON packet in Arduino we have used `ArduinoJson`. yo
 true - on (Power on)  
 false - off (Power off)  
 
+**All the devices shares `power` as default parameter**
+
 **2. Light:**
 ```
 "data": {
@@ -69,10 +71,6 @@ false - off (Power off)
 	"​brightness​": 100
 }
 ```
-`power​` ​(​boolean​​)​ - It defined state of power of device.  
-true - on (Power on)  
-false - off (Power off)  
-
 `brightness`​ ​(​number​​)​ - It is used to adjust brightness.  
 Min - 0  
 Max - 100  
@@ -88,10 +86,6 @@ Max - 100
 	"​color_temperature​": 2700,
 }
 ```
-`power​` ​(​boolean​​)​ - It defined state of power of device.  
-true - on (Power on)  
-false - off (Power off)  
-
 `brightness`​ ​(​number​​)​ - It is used to adjust brightness.  
 Min - 0  
 Max - 100  
@@ -118,10 +112,6 @@ Max - 10000
 	"​fan_speed​": 0
 }
 ```
-`power​` ​(​boolean​​)​ - It defined state of power of device.  
-true - on (Power on)  
-false - off (Power off)  
-
 `temperature`​ ​(​number​​)​ - Temperature value of AC in celsius.  
 Min - 17  
 Max - 30  
@@ -151,10 +141,6 @@ Max - 30
 	"​fan_speed​": 2
 }
 ```
-`power​` ​(​boolean​​)​ - It defined state of power of device.  
-true - on (Power on)  
-false - off (Power off)  
-
 `fan_speed`​ ​(​number​​)​ - Table/Wall fan speed.  
 0 - Off  
 1 - Low  
@@ -168,10 +154,6 @@ false - off (Power off)
 	"​fan_speed​": 60
 }
 ```
-`power​` ​(​boolean​​)​ - It defined state of power of device.  
-true - on (Power on)  
-false - off (Power off)  
-
 `fan_speed​` ​(​number​​)​ - Ceiling fan variable speed.  
 Min - 0  
 Max - 100  
