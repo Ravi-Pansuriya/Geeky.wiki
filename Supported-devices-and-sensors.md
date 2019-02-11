@@ -51,8 +51,63 @@ Example:
 
 For parsing and generating JSON packet in Arduino we have used `ArduinoJson`. you can find more details about it [here](https://arduinojson.org).
 
-### Data Packet Formats:
-**1. Switch**
+### Data Formats:
+**1. Switch/Outlet:**
+```
+"data": {
+	"​power​": true 
+}
+```
+`power`​ ​(​boolean​​)​ - It defined state of power of device.  
+true - on (Power on)  
+false - off (Power off)  
+
+**2. Light:**
+```
+"data": {
+	"​power​": true,
+	"​brightness​": 100
+}
+```
+`power​` ​(​boolean​​)​ - It defined state of power of device.  
+true - on (Power on)  
+false - off (Power off)  
+
+`brightness`​ ​(​number​​)​ - It is used to adjust brightness.  
+Min - 0  
+Max - 100  
+
+**3. Color Light (RGB):**
+```
+"data": {
+	"​power​": true,
+	"​brightness​": 100,
+	"mode": 1,
+	"​name​": "yellow",
+	"​color​": 16776960,
+	"​color_temperature​": 2700,
+}
+```
+`power​` ​(​boolean​​)​ - It defined state of power of device.  
+true - on (Power on)  
+false - off (Power off)  
+
+`brightness`​ ​(​number​​)​ - It is used to adjust brightness.  
+Min - 0  
+Max - 100  
+
+`mode`​ ​(​number​​)​ - It is used to define which color mode is currently active.  
+0 - RGB (default)  
+1 - HSV  
+2 - White Color Shades
+
+`name`​ ​(​string​​)​ - Relevant color or temperature name. It’s optional and can have ‘null’ value.
+
+`color​` ​(​number​​)​ - RGB/HSV color values as integer.
+
+`color_temperature`​ ​(​number​​)​ - for color temperature of light(white color shades) in kelvin(K).  
+Min - 1000  
+Max - 10000  
 
 
 [**< Prev**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Authentication-and-Topic-Generation-(MQTT)) | [**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Linking-with-Amazon-Alexa)
