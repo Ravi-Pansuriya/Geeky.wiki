@@ -51,7 +51,7 @@ Example:
 
 For parsing and generating JSON packet in Arduino we have used `ArduinoJson`. you can find more details about it [here](https://arduinojson.org).
 
-### Data Formats:
+### Device Data Formats:
 **1. Switch/Outlet:**
 ```
 "data": {
@@ -109,5 +109,105 @@ Max - 100
 Min - 1000  
 Max - 10000  
 
+**4. Air Conditioner:**
+```
+"data": {
+	"​power​": true,
+	"​temperature​": 27, 
+	"​mode​": 0, 
+	"​fan_speed​": 0
+}
+```
+`power​` ​(​boolean​​)​ - It defined state of power of device.  
+true - on (Power on)  
+false - off (Power off)  
+
+`temperature`​ ​(​number​​)​ - Temperature value of AC in celsius.  
+Min - 17  
+Max - 30  
+
+`mode`​ ​(​number​​)​ - AC modes.  
+0 - Auto  
+1 - Cool  
+2 - Dry  
+3 - Heat  
+4 - Fan
+
+`fan_speed​` ​(​number​​)​ - AC fan speed.  
+0 - Auto  
+1 - Low  
+2 - Mid  
+3 - High  
+
+**5. Thermostat:**
+```
+// under development (coming soon)
+```
+
+**6. Fan (Table/Wall):**
+```
+"data": {
+	"​power​": true,
+	"​fan_speed​": 2
+}
+```
+`power​` ​(​boolean​​)​ - It defined state of power of device.  
+true - on (Power on)  
+false - off (Power off)  
+
+`fan_speed`​ ​(​number​​)​ - Table/Wall fan speed.  
+0 - Off  
+1 - Low  
+2 - Mid  
+3 - High  
+
+**6. Ceiling Fan:**
+```
+"data": {
+	"​power​": true,
+	"​fan_speed​": 60
+}
+```
+`power​` ​(​boolean​​)​ - It defined state of power of device.  
+true - on (Power on)  
+false - off (Power off)  
+
+`fan_speed​` ​(​number​​)​ - Ceiling fan variable speed.  
+Min - 0  
+Max - 100  
+
+### Sensor Data Formats:
+**1. Temperature:**
+```
+"data": {
+	"​value​": 28,
+	"​unit​": "C"
+}
+```
+`value`​ ​(​number​​)​ - Temperature value.   
+
+`unit`​ ​(​string​​)​ - Temperature unit.  
+C - Celsius  
+F - Fahrenheit
+
+**2. Humidity:**
+```
+"data": {
+	"​value​": 30,
+}
+```
+`value`​ ​(​number​​)​ - Humidity value in percentage (​%​​).  
+Min - 0  
+Max - 100  
+
+**3. Ambient Light:**
+```
+"data": {
+	"​value​": 60,
+}
+```
+`value`​ ​(​number​​)​ - Ambient light value in percentage (​%​​).   
+Min - 0
+Max - 100
 
 [**< Prev**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Authentication-and-Topic-Generation-(MQTT)) | [**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Linking-with-Amazon-Alexa)
