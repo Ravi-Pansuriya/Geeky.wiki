@@ -30,4 +30,4 @@ For more details about **type** and **data** check [here](https://github.com/Rav
 
 For parsing and generating JSON packet in Arduino we have used `ArduinoJson`. you can find more details about it [here](https://arduinojson.org).
 
-[**< Prev**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Authentication-and-Topic-Generation-(MQTT)) | [**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Supported-devices-and-sensors)
+[**< Prev**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Supported-devices-and-sensors) | [**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Linking-with-Amazon-Alexa)
