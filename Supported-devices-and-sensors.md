@@ -19,7 +19,7 @@
 
 Sensors data can only be updated via publishing packet using MQTT client. And only readable via Geeky web panel and mobile app as of now. (Feature to read sensor values by Alexa and Google Home will be added later)
 
-## MQTT message format:
+## MQTT message format
 
 Geeky has it's own messaging format based on JSON. Every message you publish or receive on subscribe is JSON.
 
