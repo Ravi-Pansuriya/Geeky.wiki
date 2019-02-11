@@ -23,4 +23,4 @@ Sensors data can only be updated via publishing packet using MQTT client. And on
 **1. Switch**
 
 
-[**< Prev**](https://github.com/Ravi-Pansuriya/Geeky/wiki/MQTT-message-format) | [**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Linking-with-Amazon-Alexa)
+[**< Prev**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Authentication-and-Topic-Generation-(MQTT)) | [**Next >**](https://github.com/Ravi-Pansuriya/Geeky/wiki/MQTT-message-format)
