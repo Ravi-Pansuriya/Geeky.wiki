@@ -7,7 +7,7 @@
 | **Color Light (RGB)**   | 4     | Yes         | Yes          | Yes         |
 | **Air Conditioner**     | 5     | Yes         | No           | Yes         |
 | **Thermostat**          | 6     | No          | No           | No          |
-| **Fan**                 | 7     | Yes         | Yes          | Yes         |
+| **Fan (Table/Wall)**    | 7     | Yes         | Yes          | Yes         |
 | **Ceiling Fan**         | 8     | Yes         | Yes          | Yes         |
 
 ### Supported Sensors:
