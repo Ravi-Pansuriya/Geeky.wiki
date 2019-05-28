@@ -9,3 +9,6 @@ Alexa has plenty of devices supported and we are gonna use few of them for our p
 
 Capabilities:  
   1. [PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)  
+
+
+[**< Prev**](https://github.com/Ravi-Pansuriya/Geeky/wiki/Linking-with-Amazon-Alexa)
