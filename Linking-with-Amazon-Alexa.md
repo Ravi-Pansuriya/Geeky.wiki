@@ -8,7 +8,7 @@ Alexa has plenty of devices supported and we are gonna use few of them for our p
 - **[Switch:](https://developer.amazon.com/docs/smarthome/connect-a-switch-to-alexa.html)**  
 
 Capabilities:  
-  1. [PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)
+  1. [PowerController](https://developer.amazon.com/docs/device-apis/alexa-powercontroller.html)  
 
 - **[Plug (Outlet):](https://developer.amazon.com/docs/smarthome/connect-a-plug-to-alexa.html)**  
 
